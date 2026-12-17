@@ -1,0 +1,9 @@
+{
+  "projects": [
+    {"project": "Aurora Storefront", "budget": 120000, "spent": 68400, "progress": 62, "target": 210000, "earned": 118000},
+    {"project": "Beta Logistics Hub", "budget": 85000, "spent": 61200, "progress": 55, "target": 140000, "earned": 74000},
+    {"project": "Cedar Rebrand", "budget": 42000, "spent": 18900, "progress": 48, "target": 70000, "earned": 31000},
+    {"project": "Delta Checkout", "budget": 64000, "spent": 71100, "progress": 88, "target": 150000, "earned": 132000},
+    {"project": "Echo Loyalty App", "budget": 98000, "spent": 44100, "progress": 45, "target": 175000, "earned": 82000}
+  ]
+}
