@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Project health">
+<rect width="880" height="460" fill="#0d0d24"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#eef0ff">ARA 1287 — Project health (0-100, attention first)</text>
+<text x="40" y="108" font-family="monospace" font-size="16" fill="#c7d2fe">Delta Checkout</text><rect x="260" y="86" width="259.9" height="34" rx="9" fill="#f87171"/><text x="531.9" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">56.5 over_budget</text>
+<text x="40" y="172" font-family="monospace" font-size="16" fill="#c7d2fe">Beta Logistics Hub</text><rect x="260" y="150" width="277.8" height="34" rx="9" fill="#fbbf24"/><text x="549.8" y="172" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">60.4 at_risk</text>
+<text x="40" y="236" font-family="monospace" font-size="16" fill="#c7d2fe">Aurora Storefront</text><rect x="260" y="214" width="452.2" height="34" rx="9" fill="#34d399"/><text x="724.2" y="236" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">98.3 on_track</text>
+<text x="40" y="300" font-family="monospace" font-size="16" fill="#c7d2fe">Cedar Rebrand</text><rect x="260" y="278" width="454.9" height="34" rx="9" fill="#34d399"/><text x="726.9" y="300" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">98.9 on_track</text>
+<text x="40" y="364" font-family="monospace" font-size="16" fill="#c7d2fe">Echo Loyalty App</text><rect x="260" y="342" width="460.0" height="34" rx="9" fill="#34d399"/><text x="732.0" y="364" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">100.0 on_track</text>
+</svg>
